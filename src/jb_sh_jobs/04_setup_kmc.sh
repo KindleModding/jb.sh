@@ -4,6 +4,7 @@ chmod -R a+rx /var/local/kmc/sbin/*
 chmod -R a+rx /var/local/kmc/kindlepw2/*
 chmod -R a+rx /var/local/kmc/kindlehf/*
 chmod 0664 /var/local/kmc/system_patches/kmc.conf
+chmod 0664 /var/local/kmc/system_patches/kmc_unbrick.conf
 chmod a+rx /var/local/kmc/system_patches/patch_system.sh
 chmod a+rx /var/local/kmc/system_patches/run_patch.sh
 
