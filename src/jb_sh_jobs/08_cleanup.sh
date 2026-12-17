@@ -19,6 +19,7 @@ if [ $RUN_MODE -eq 1 ] || [ $JAILBROKEN -eq 0 ]; then
     /var/local/kmc/bin/fbink -y 3 -m -S 7 "Restarting Kindle"
     sleep 2 # So they can read what's about to happen
     destroy_otas
-    echo "" > /var/local/platform-metrics/pending-notifications
+    mkdir -p /var/local/platform-metrics
+    : > /var/local/platform-metrics/pending-notifications
     reboot
 fi
